@@ -1,4 +1,4 @@
-# Vesm-1: Arduino Kassinn
+# VESM-1: Arduino Kassinn
 
 ## A) Logo
 
